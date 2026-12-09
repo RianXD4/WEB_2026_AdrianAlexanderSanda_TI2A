@@ -1,10 +1,11 @@
 <?php
  $page_title = "Beranda";
  include __DIR__ . '/includes/header.php';
-
+ $config = require __DIR__ . 'includes/config.php'
 ?>
 
         <section>
+            <h1><?php echo $config['db_host']?></h1>
             <h2>Selamat Datang di Sistem Perpustakaan Mini</h2>
             <p>Aplikasi sederhana untuk mngelola data buku dan anggota perpustakaan</p>
             <img src="dadline.png" alt="serem" width="10%">
